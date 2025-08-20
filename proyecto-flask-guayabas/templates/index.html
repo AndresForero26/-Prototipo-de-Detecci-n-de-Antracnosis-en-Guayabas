@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <title>Guayaba Scan</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png"/>
+
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+    />
+    <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"/>
+</head>
+<body id="page-top">
+<!-- Navigation-->
+<nav
+        class="navbar navbar-expand-lg fixed-top shadow-sm"
+        style="background-color: #198754"
+        id="mainNav"
+>
+    <div class="container px-4">
+        <a class="navbar-brand fw-bold text-white" href="#page-top">
+            Guayaba Scan
+        </a>
+        <button
+                class="navbar-toggler text-white border-0"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarResponsive"
+                aria-controls="navbarResponsive"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link text-white fw-semibold" href="#home">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white fw-semibold" href="#objetivos"
+                    >Objetivos</a
+                    >
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white fw-semibold" href="#detector"
+                    >Detector</a
+                    >
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Header -->
+<header
+        id="home"
+        class="text-white"
+        style="background-color: #198754; padding: 100px 0 80px 0"
+>
+    <div class="container px-4">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <h1 class="fw-bold display-6 mb-3">
+                    Prototipo de Detección de
+                    <span class="text-warning">Antracnosis</span> en Guayabas
+                </h1>
+                <p class="lead mb-4">
+                    Trabajo de grado presentado para optar al título de Ingeniero de
+                    Sistemas y Computación.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a class="btn btn-light px-4 py-2 fw-semibold" href="#objetivos"
+                    >Objetivos</a
+                    >
+                    <a
+                            class="btn btn-outline-light px-4 py-2 fw-semibold"
+                            href="#detector"
+                    >Detector</a
+                    >
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img
+                        src="{{ url_for('static', filename='assets/img/guayaba.png') }}"
+                        alt="Imagen de guayaba"
+                        class="img-fluid rounded-4 p-2"
+                />
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Objetivos -->
+<section id="objetivos" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Objetivos</h2>
+            <p class="text-muted">
+                <strong>General:</strong> Desarrollar un prototipo de detección de
+                Antracnosis en guayabas utilizando Deep Learning y enfocado en bajos
+                costos computacionales para identificar y clasificar frutos
+                infectados con datos provenientes del departamento de Santander.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm border-0 text-center p-4">
+                    <div class="mb-3">
+                        <i class="bi bi-exclamation-circle fs-1"></i>
+                    </div>
+                    <h5 class="fw-semibold">Analizar</h5>
+                    <p class="text-muted mb-0">
+                        La problemática de la Antracnosis en cultivos de guayaba
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm border-0 text-center p-4">
+                    <div class="mb-3">
+                        <i class="bi bi-camera fs-1"></i>
+                    </div>
+                    <h5 class="fw-semibold">Recolectar</h5>
+                    <p class="text-muted mb-0">
+                        Imágenes de guayabas sanas e infectadas
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm border-0 text-center p-4">
+                    <div class="mb-3">
+                        <i class="bi bi-cpu fs-1"></i>
+                    </div>
+                    <h5 class="fw-semibold">Diseñar y entrenar</h5>
+                    <p class="text-muted mb-0">
+                        Un modelo de redes neuronales convolucionales
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm border-0 text-center p-4">
+                    <div class="mb-3">
+                        <i class="bi bi-code-slash fs-1"></i>
+                    </div>
+                    <h5 class="fw-semibold">Desarrollar</h5>
+                    <p class="text-muted mb-0">
+                        Una interfaz web para la carga y clasificación de imágenes
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Detector -->
+<section id="detector" class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Detector</h2>
+            <p class="text-muted">
+                Arrastra y suelta tu imagen de guayaba aquí, o haz clic para subir.
+                Asegúrate de que se vea el fruto completo y los síntomas de
+                Antracnosis.
+            </p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <div
+                        class="border border-2 border-dashed rounded-4 p-5 text-center bg-light"
+                        style="cursor: pointer"
+                        onclick="document.getElementById('fileUpload').click();"
+                >
+                    <i
+                            class="bi bi-image-fill text-muted mb-3"
+                            style="font-size: 5rem"
+                    ></i>
+                    <p class="text-muted mb-3">
+                        Arrastra y suelta tu imagen aquí,<br/>
+                        o haz clic para seleccionar
+                    </p>
+                    <form action="#" method="post" enctype="multipart/form-data">
+                        <input
+                                type="file"
+                                id="fileUpload"
+                                name="file"
+                                accept=".jpg,.jpeg,.png"
+                                class="d-none"
+                                required
+                                onchange="this.form.submit();"
+                        />
+                        <button type="submit" class="btn btn-success mt-2 px-4">
+                            <i class="bi bi-upload me-2" style="color: #fff"></i> Subir
+                            archivo
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-center text-white py-3 mt-5">
+    <p class="mb-0 text-white-50">
+        © Guayaba Scan 2025. <br/>Andrés Forero - Javier Tunjo
+    </p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ url_for('static', filename='js/scripts.js') }}"></script>
+</body>
+</html>
